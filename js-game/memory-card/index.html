@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <a href="../../index.html" class="back-btn">
+            ← Back to GameZone
+        </a>
+
+        <h1>Memory Card Game</h1>
+        <p class="subtitle">Find all the matching pairs!</p>
+
+        <div class="score-board">
+            <div class="score">
+                <h3>Moves</h3>
+                <p id="moves">0</p>
+            </div>
+
+            <div class="score">
+                <h3>Time</h3>
+                <p id="timer">00:00</p>
+            </div>
+
+            <div class="score">
+                <h3>Matches</h3>
+                <p id="matches">0 / 6</p>
+            </div>
+        </div>
+
+        <div class="card-container" id="card-container">
+            <!-- Cards will be created using JavaScript -->
+        </div>
+
+        <button id="restart-btn">Restart Game</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
