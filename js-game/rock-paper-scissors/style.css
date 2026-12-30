@@ -1,0 +1,174 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    text-align: center;
+    width: 100%;
+    max-width: 650px;
+    padding: 25px;
+}
+
+.home-btn {
+    display: inline-block;
+    color: #c4b5fd;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #a78bfa;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 35px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+
+/* Choice Buttons */
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.choice-btn {
+    background: #1e293b;
+    color: white;
+
+    border: 2px solid #475569;
+    border-radius: 15px;
+
+    width: 120px;
+    height: 120px;
+
+    font-size: 40px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choice-btn span {
+    display: block;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.choice-btn:hover {
+    background: #312e81;
+    border-color: #a78bfa;
+    transform: translateY(-7px);
+}
+
+
+/* Result Section */
+.result-section {
+    background: #1e293b;
+
+    padding: 25px;
+    border-radius: 12px;
+
+    margin-top: 35px;
+}
+
+#result {
+    color: #c4b5fd;
+    margin-bottom: 20px;
+}
+
+.result-section p {
+    color: #cbd5e1;
+    margin: 10px 0;
+}
+
+
+/* Scoreboard */
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.score-box {
+    background: #1e293b;
+
+    width: 130px;
+    padding: 20px;
+
+    border-radius: 12px;
+}
+
+.score-box h3 {
+    color: #c4b5fd;
+    margin-bottom: 12px;
+}
+
+.score-box p {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+/* Reset Button */
+#reset-btn {
+    margin-top: 30px;
+
+    padding: 12px 25px;
+
+    background: #7c3aed;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#reset-btn:hover {
+    background: #6d28d9;
+}
+
+
+/* Responsive Design */
+@media (max-width: 450px) {
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .choice-btn {
+        width: 90px;
+        height: 100px;
+        font-size: 30px;
+    }
+
+    .scoreboard {
+        gap: 12px;
+    }
+
+}

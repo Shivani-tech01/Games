@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rock Paper Scissors | JS GameZone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <a href="../../index.html" class="home-btn">
+            ← Back to GameZone
+        </a>
+
+        <h1>Rock Paper Scissors</h1>
+
+        <p class="subtitle">
+            Can you defeat the computer?
+        </p>
+
+
+        <!-- Player Choices -->
+        <h2>Choose Your Move</h2>
+
+        <div class="choices">
+
+            <button class="choice-btn" data-choice="rock">
+                ✊
+                <span>Rock</span>
+            </button>
+
+            <button class="choice-btn" data-choice="paper">
+                ✋
+                <span>Paper</span>
+            </button>
+
+            <button class="choice-btn" data-choice="scissors">
+                ✌️
+                <span>Scissors</span>
+            </button>
+
+        </div>
+
+
+        <!-- Result Section -->
+        <div class="result-section">
+
+            <h2 id="result">Make your move!</h2>
+
+            <p id="player-choice">
+                Your choice: -
+            </p>
+
+            <p id="computer-choice">
+                Computer choice: -
+            </p>
+
+        </div>
+
+
+        <!-- Scoreboard -->
+        <div class="scoreboard">
+
+            <div class="score-box">
+                <h3>You</h3>
+                <p id="player-score">0</p>
+            </div>
+
+            <div class="score-box">
+                <h3>Computer</h3>
+                <p id="computer-score">0</p>
+            </div>
+
+        </div>
+
+
+        <button id="reset-btn">
+            Reset Score
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

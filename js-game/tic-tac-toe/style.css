@@ -1,0 +1,108 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    text-align: center;
+    padding: 25px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.home-btn {
+    display: inline-block;
+    color: #c4b5fd;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 38px;
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+#status {
+    margin-bottom: 25px;
+    color: #c4b5fd;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+    width: 100%;
+    max-width: 330px;
+    margin: auto;
+}
+
+.cell {
+    aspect-ratio: 1 / 1;
+
+    border: 2px solid #475569;
+    border-radius: 12px;
+
+    background: #1e293b;
+    color: white;
+
+    font-size: 45px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cell:hover {
+    background: #334155;
+    border-color: #a78bfa;
+}
+
+#restart-btn {
+    margin-top: 30px;
+
+    padding: 12px 25px;
+
+    background: #7c3aed;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#restart-btn:hover {
+    background: #6d28d9;
+}
+
+@media (max-width: 400px) {
+    .cell {
+        font-size: 35px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}
