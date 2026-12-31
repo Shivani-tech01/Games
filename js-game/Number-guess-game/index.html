@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Number Guessing Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <a href="../../index.html" class="back-btn">
+            ← Back to GameZone
+        </a>
+
+        <h1>🔢 Number Guessing Game</h1>
+
+        <p class="description">
+            I have selected a number between 1 and 100.
+            Can you guess it?
+        </p>
+
+        <div class="game-box">
+
+            <h2>Enter Your Guess</h2>
+
+            <input
+                type="number"
+                id="guess-input"
+                placeholder="Enter a number"
+                min="1"
+                max="100"
+            >
+
+            <button id="guess-btn">Check Guess</button>
+
+            <p id="message">Start guessing!</p>
+
+            <div class="attempts">
+                Attempts: <span id="attempts">0</span>
+            </div>
+
+            <button id="restart-btn">Restart Game</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
