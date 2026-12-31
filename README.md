@@ -1,55 +1,95 @@
-🎮 GameZone
+🎮 JS-GameZone
 
 Welcome to GameZone! 👾
 
-GameZone is a collection of fun, interactive browser games built using HTML, CSS, and JavaScript. This project is part of my JavaScript learning journey, where I am practising DOM manipulation, event handling, functions, arrays, and game logic by building real-world mini projects.
+GameZone is a collection of fun, interactive, and browser-based games developed using HTML, CSS, and JavaScript.
+
+This project is part of my web development learning journey. My goal is to improve my JavaScript programming skills by building practical projects and understanding how interactive websites work.
 
 🚀 Available Games
 
 1. ⭕ Tic Tac Toe
 
-Classic two-player X and O game.
+A classic two-player game where players take turns placing X and O on a 3×3 board.
 
-Players take turns marking the board.
+Features:
 
-Detects winning combinations and draws.
+Two-player gameplay.
 
-Includes a restart option.
+Winning combination detection.
+
+Draw detection.
+
+Restart game option.
 
 2. ✊ Rock Paper Scissors
 
-Play against the computer.
+A fun game where you compete against the computer.
 
-Computer generates a random choice.
+Features:
 
-Automatically detects the winner.
+Player vs Computer.
 
-Keeps track of player and computer scores.
+Random computer selection.
 
-Includes a reset option.
+Automatic winner detection.
+
+Score tracking.
+
+Reset score option.
 
 3. 🧠 Memory Card Game
 
-Find all matching emoji pairs.
+A memory-based game where you find matching emoji pairs.
 
-Flip two cards at a time.
+Features:
 
-Tracks the number of moves.
+12 cards with 6 matching pairs.
 
-Includes a timer.
+Card flipping interaction.
 
-Displays a winning message when all pairs are matched.
+Move counter.
 
-Includes a restart option.
+Game timer.
 
-🛠️ Technologies Used
+Matching pair detection.
 
-HTML5 – Structure of the games.
+Winning message.
 
-CSS3 – Styling, layouts, and animations.
+Restart option.
 
-JavaScript – Game logic, DOM manipulation, and event handling.
+4. 🔢 Number Guessing Game
 
-Git & GitHub – Version control and project management.
+A logic-based game where you try to guess the random number selected by the computer.
 
-VS Code – Development environment.
+Features:
+
+Random number generation between 1 and 100.
+
+Higher and lower hints.
+
+Attempts counter.
+
+Input validation.
+
+Winning message.
+
+Restart option.
+
+5. 🐹 Whack-a-Mole
+
+An interactive arcade game where you click randomly appearing moles to score points.
+
+Features:
+
+3×3 game board.
+
+Random mole appearance.
+
+30-second countdown.
+
+Score tracking.
+
+Start and restart functionality.
+
+Final score display.
